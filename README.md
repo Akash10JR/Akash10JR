@@ -1,27 +1,92 @@
-# 💫 About Me:
-Hi I'm Akash J <br>A Data Scientist
+<div align="center">
 
+  <!-- Dynamic Waving Gradient Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,18,24&height=220&section=header&text=Akash&fontSize=65&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20UI%20Craftsman%20%E2%80%A2%20Open-Source&descAlignY=58&descAlign=50" width="100%" />
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akashreigns273@gmail.com) 
+  <!-- Modern Animated Subtitle -->
+  <a href="https://github.com/Akash10JR">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&height=45&lines=Crafting+Pixel-Perfect+Web+Interfaces;Obsessed+with+Speed%2C+Animations+%26+UX;Exploring+Linux+Kernels+%26+Modern+AI+Tools" alt="Typing SVG" />
+  </a>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Akash10JR&theme=onedark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Akash10JR&theme=onedark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Akash10JR&theme=onedark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+  <br />
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Akash10JR&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+  <!-- Sleek Modern Social Links -->
+  <p align="center">
+    <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    &nbsp;
+    <a href="https://yourportfolio.vercel.app" target="_blank">
+      <img src="https://img.shields.io/badge/Live_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+    </a>
+    &nbsp;
+    <a href="mailto:your_email@gmail.com" target="_blank">
+      <img src="https://img.shields.io/badge/Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    </a>
+  </p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Akash10JR&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<br />
+
+### ⚡ What I Do
+
+```typescript
+type Developer = {
+  name: "Akash";
+  role: "Frontend & Web Developer";
+  philosophy: "Simplicity is the prerequisite for reliability.";
+  stack: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Linux"];
+  currentFocus: "High-performance interactive web apps & design systems";
+};
+```
 
 ---
-[![](https://komarev.com/ghpvc/?username=Akash10JR&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 💻 Arsenal & Technologies
+
+<!-- Modern rounded unified icon set -->
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,tailwind,vite&perline=7&theme=dark" /><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,nextjs,linux,bash,git,github,vscode&perline=7&theme=dark" />
+</div>
+
+<br />
+
+---
+
+### 📊 Real-Time Telemetry
+
+<div align="center">
+  <!-- GitHub Transparent Stats -->
+  <table border="0">
+    <tr>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api?username=Akash10JR&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=38bdf8&icon_color=818cf8&text_color=94a3b8" alt="GitHub Stats" width="400" />
+      </td>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akash10JR&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=38bdf8&text_color=94a3b8" alt="Top Languages" width="350" />
+      </td>
+    </tr>
+  </table>
+
+  <!-- Live Streak Stats -->
+  <img src="https://streak-stats.demolab.com/?user=Akash10JR&theme=tokyonight&hide_border=true&background=00000000&stroke=38bdf8&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8" alt="Streak Stats" width="85%" />
+</div>
+
+<br />
+
+---
+
+### 🐍 Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akash10JR/Akash10JR/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akash10JR/Akash10JR/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/Akash10JR/Akash10JR/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+<br />
+
+<!-- Modern Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,18,24&height=100&section=footer" width="100%" />
