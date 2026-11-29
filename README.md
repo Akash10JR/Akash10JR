@@ -29,19 +29,25 @@
 
 <br />
 
-### ⚡ What I Do
-
-```typescript
-type Developer = {
-  name: "Akash";
-  role: "Frontend & Web Developer";
-  philosophy: "Simplicity is the prerequisite for reliability.";
-  stack: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Linux"];
-  currentFocus: "High-performance interactive web apps & design systems";
-};
-```
-
----
+<div align="center">
+  <table border="0">
+    <tr>
+      <td style="background: transparent;">
+        <!-- macOS Window Header -->
+        <div style="background: #161b22; border-radius: 12px 12px 0 0; padding: 10px 14px; border: 1px solid rgba(255,255,255,0.1); border-bottom: none; display: flex; align-items: center; gap: 6px;">
+          <span style="height: 10px; width: 10px; background: #ff5f56; border-radius: 50%; display: inline-block;"></span>
+          <span style="height: 10px; width: 10px; background: #ffbd2e; border-radius: 50%; display: inline-block;"></span>
+          <span style="height: 10px; width: 10px; background: #27c93f; border-radius: 50%; display: inline-block;"></span>
+          <span style="margin-left: 10px; font-family: monospace; font-size: 11px; color: #8b949e;">akash@developer:~</span>
+        </div>
+        <!-- Animated Terminal Body -->
+        <a href="https://github.com/Akash10JR">
+          <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2500&pause=1000&color=38BDF8&background=0D1117&center=false&vCenter=true&multiline=true&width=550&height=150&lines=%24+cat+developer.ts%0A%3E+Role%3A+Frontend+%26+Web+Architect%0A%3E+Stack%3A+React+%E2%80%A2+Next.js+%E2%80%A2+Tailwind+%E2%80%A2+TypeScript%0A%3E+Focus%3A+Building+Glassy%2C+High-Performance+Web+UIs%0A%3E+Status%3A+Open+for+cool+projects+%E2%9C%A8" alt="Terminal" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ### 💻 Arsenal & Technologies
 
